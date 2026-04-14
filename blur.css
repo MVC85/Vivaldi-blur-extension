@@ -1,0 +1,15 @@
+/* ImageBlur Extension */
+
+body.imageblur-on img,
+body.imageblur-on picture img {
+  filter: blur(35px) brightness(0.85) !important;
+  transition: filter 0.3s ease !important;
+  will-change: filter !important;
+  cursor: zoom-in !important;
+}
+
+body.imageblur-on img:hover,
+body.imageblur-on picture img:hover {
+  filter: blur(0px) brightness(1) !important;
+  cursor: zoom-out !important;
+}
